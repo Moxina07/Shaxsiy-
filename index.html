@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moxina — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo">Moxina</a>
+      <nav class="nav">
+        <a href="#hero" class="active">Bosh Sahifa</a>
+        <a href="#about">Haqimda</a>
+        <a href="#skills">Ko'nikmalar</a>
+        <a href="#projects">Loyihalar</a>
+        <a href="#blogs">Bloglar</a>
+        <a href="#contact">Aloqa</a>
+      </nav>
+      <div class="header-right">
+        <div class="search-box">
+          <input type="text" placeholder="Qidiruv..." />
+        </div>
+        <a href="https://instagram.com" target="_blank" class="social-link">Instagram</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <!-- Card -->
+        <div class="profile-card">
+          <div class="card-border">
+            <div class="avatar-box">
+              <img src="images/avatar.jpg" alt="Moxina" class="avatar-img" />
+            </div>
+            <h2 class="profile-name">Moxina</h2>
+            <p class="profile-role">Full-stack dasturchi</p>
+            <ul class="profile-info">
+              <li>📧 usmanovamoxina907@gmail.com</li>
+              <li>📍 O'zbekiston</li>
+              <li>💼 To'liq stavka / Frilans</li>
+            </ul>
+            <a href="images/cv.pdf" download class="btn-cv">CV Yuklab Olish 📥</a>
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="hero-content">
+          <div class="code-tag">&lt;h1&gt;</div>
+          <h1 class="main-title">
+            Salom! <br />
+            Men Moxina <br />
+            <span class="highlight">Full-Stack Dasturchiman</span>
+          </h1>
+          <div class="code-tag">&lt;/h1&gt;</div>
+
+          <div class="code-tag">&lt;p&gt;</div>
+          <p class="description">
+            Men biznesingiz uchun zamonaviy va sifatli veb-saytlar yaratishga yordam beraman.
+          </p>
+          <div class="code-tag">&lt;/p&gt;</div>
+
+          <a href="#contact" class="btn-contact">Bog'lanish ✉️</a>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-box">
+          <div class="stat-item"><span class="stat-num">4</span><span class="stat-text">Dasturlash tillari</span></div>
+          <div class="stat-item"><span class="stat-num">6</span><span class="stat-text">Ish qurollari</span></div>
+          <div class="stat-item"><span class="stat-num">8</span><span class="stat-text">Tajriba yili</span></div>
+        </div>
+      </div>
+      <div class="bg-watermark">Dasturchi</div>
+    </section>
+
+    <!-- 2. Men Haqimda -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-title-box">
+          <span class="section-icon">📍</span>
+          <h2 class="section-title">Men Haqimda</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text-card">
+            <div class="code-tag">&lt;p&gt;</div>
+            <h3>Salom</h3>
+            <p>Mening ismim Moxina. Men HTML, CSS, JavaScript va React texnologiyalari yordamida zamonaviy veb-saytlar hamda interfeyslar yaratishga ihtisoslashganman.</p>
+            <p>Har bir proyektda sifatli va tezkor kod yozishga intilaman.</p>
+            <div class="code-tag">&lt;/p&gt;</div>
+          </div>
+          <div class="about-image-card">
+            <img src="images/workspace.jpg" alt="Workspace" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 3. Ko'nikmalarim -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-title-box">
+          <span class="section-icon">📍</span>
+          <div class="code-icon">&lt;/&gt;</div>
+          <h2 class="section-title">Ko'nikmalarim</h2>
+          <p class="section-subtitle">Men doimo yangi bilimlar olishga va mahoratimni oshirishga intilaman</p>
+        </div>
+        <div class="skills-categories">
+          <div class="skill-cat-btn">Veb Dasturlash</div>
+          <div class="skill-cat-btn">Mobil Dasturlash</div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card"><div class="skill-icon orange">HTML</div><span>HTML</span></div>
+          <div class="skill-card"><div class="skill-icon blue">CSS</div><span>CSS</span></div>
+          <div class="skill-card"><div class="skill-icon yellow">JS</div><span>JS</span></div>
+          <div class="skill-card"><div class="skill-icon cyan">REACT</div><span>REACT</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Loyihalarim -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-title-box">
+          <span class="section-icon">📍</span>
+          <h2 class="section-title">Loyihalarim</h2>
+          <p class="section-subtitle">Men ushbu ajoyib loyihalar ustida ishlashimdan mamnun bo'lganman</p>
+        </div>
+        <div class="projects-slider">
+          <button class="slider-arrow">&lt;</button>
+          <div class="project-preview">
+            <img src="images/project-preview.jpg" alt="Loyiha" />
+            <a href="#" class="btn-project-link">Saytni ko'rish ↗</a>
+          </div>
+          <button class="slider-arrow">&gt;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Bloglar -->
+    <section class="section" id="blogs">
+      <div class="container">
+        <div class="section-title-box">
+          <span class="section-icon">📍</span>
+          <h2 class="section-title">Bloglar</h2>
+          <p class="section-subtitle">Texnologiya va biznes haqidagi fikrlarim, obuna bo'lishga taklif etaman</p>
+        </div>
+        <div class="blog-card">
+          <img src="images/blog-img.jpg" alt="Blog" class="blog-img" />
+          <div class="blog-content">
+            <h3>Web dasturchi bo'lishim uchun nima qilishim kerak?</h3>
+            <p>Web dasturlash — bu internet uchun veb-saytlar va ilovalar yaratish, ularni ishlab chiqish hamda qo'llab-quvvatlash...</p>
+            <div class="blog-meta">
+              <span>Web Dasturlash</span> • <span>Muallif: Moxina</span> • <span>Sana: 17-Oktabr, 2026</span>
+            </div>
+          </div>
+        </div>
+        <div class="blog-actions">
+          <a href="#" class="btn-outline">Ko'proq ko'rish</a>
+          <a href="#" class="btn-solid">Obuna Bo'lish</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Aloqa -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-title-box">
+          <span class="section-icon">📍</span>
+          <h2 class="section-title">Aloqa</h2>
+          <p class="section-subtitle">Men hozirda frilans loyihalari uchun ochiqman</p>
+        </div>
+
+        <form class="contact-form">
+          <h3 class="form-title">Menga Xabar Yuboring</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Ismingizni kiriting*</label>
+              <input type="text" required placeholder="Ismingiz..." />
+            </div>
+            <div class="form-group">
+              <label>E-pochtangizni kiriting*</label>
+              <input type="email" required placeholder="Email..." />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Xabaringizni shu yerga yozing*</label>
+            <textarea required rows="4" placeholder="Xabar..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Xabarni Yuborish ↗</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>© 2026 Moxina. Barcha huquqlar himoyalangan.</p>
+      <div class="footer-links">
+        <a href="#">Maxfiylik siyosati</a>
+        <a href="#">Foydalanish shartlari</a>
+      </div>
+      <p class="footer-design">Dizayn: Moxina</p>
+    </div>
+  </footer>
+
+</body>
+</html>
